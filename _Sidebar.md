@@ -47,7 +47,5 @@ Comunicación entre frontend y backend.
 ---
 
 ### Documentación
-
--[ Introducción](Introduccion)
--
--[ Requerimientos funcionales](Requerimientos-Funcionales)
+- [ Introducción](Introduccion)
+- [ Requerimientos funcionales](Requerimientos-Funcionales)
