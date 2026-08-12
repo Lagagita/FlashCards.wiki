@@ -10,8 +10,8 @@ Home
 
 | Sección | Descripción |
 |---|---|
-| 📌 [Introducción](Introduccion) | Descripción general, objetivo y alcance del proyecto. |
-| ⚙️ [Requerimientos funcionales](Requerimientos-Funcionales) | Funcionalidades que deberá cumplir el sistema. |
+| [Introducción](Introduccion) | Descripción general, objetivo y alcance del proyecto. |
+| [Requerimientos funcionales](Requerimientos-Funcionales) | Funcionalidades que deberá cumplir el sistema. |
 
 ---
 
