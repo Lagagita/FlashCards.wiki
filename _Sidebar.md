@@ -43,9 +43,3 @@ Sesiones de estudio.
 Registro del progreso.
 Consulta de estadísticas.
 Comunicación entre frontend y backend.
-
----
-
-### Documentación
-- [ Introducción](Introduccion)
-- [ Requerimientos funcionales](Requerimientos-Funcionales)
