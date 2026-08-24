@@ -1,9 +1,4 @@
 Home
-
-# StudyCards
-
-Aplicación móvil para el aprendizaje mediante tarjetas didácticas digitales (flashcards) con repetición espaciada e IA.
-
 ---
 
 ## Documentación del proyecto
