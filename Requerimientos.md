@@ -1,5 +1,4 @@
 | **Código** | **Descripcion** | **Rol** | **Usuario Funcional** | 
 | :--- | :--- | :--- | :--- |
 | RQ-01 | El estudiante necesita crear una materia indicando su nombre, una descripción opcional y un color identificador, para diferenciarla visualmente de las demás en su listado. Si se equivoca al escribir el nombre o cambia de opinión sobre cómo organizar su estudio, debe poder editar el nombre, la descripción o el color en cualquier momento | Desarrolladores | Estudiantes |
-| :--- | :--- | :--- | :--- |
 | RQ-02 | El estudiante necesita eliminar una materia cuando ya no la va a usar. Como una materia puede tener tarjetas asociadas, el sistema debe advertirle antes de borrarla y, si confirma, eliminar en cascada todas las tarjetas que pertenecen a esa materia | Desarrolladores | Estudiantes |
