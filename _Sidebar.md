@@ -1,8 +1,8 @@
 Home
 
-# FlashCards
+# StudyCards
 
- Aplicación móvil para el aprendizaje mediante tarjetas didácticas digitales.
+Aplicación móvil para el aprendizaje mediante tarjetas didácticas digitales (flashcards) con repetición espaciada e IA.
 
 ---
 
@@ -11,35 +11,23 @@ Home
 | Sección | Descripción |
 |---|---|
 | [Introducción](Introduccion) | Descripción general, objetivo y alcance del proyecto. |
-| [Requerimientos funcionales](Requerimientos-Funcionales) | Funcionalidades que deberá cumplir el sistema. |
+| [Requerimientos Funcionales](Requerimientos-Funcionales) | Funcionalidades que deberá cumplir el sistema. |
 
 ---
 
 ## Organización del proyecto
 
-### Aplicación móvil
-Interfaz principal mediante la cual los usuarios podrán crear, gestionar y estudiar sus tarjetas.
-
-### Backend
-Componente encargado de gestionar usuarios, mazos, tarjetas, sesiones y progreso.
-
-### Base de datos
-Almacenamiento de la información necesaria para el funcionamiento de la aplicación.
+| Sección | Descripción |
+|---|---|
+| [Modelo Conceptual](Modelo-Conceptual) | Entidades, atributos y relaciones del dominio. |
+| [Historias de Usuario](Historias-de-Usuario) | Requerimientos redactados bajo el criterio INVEST. |
+| [Backlog](Backlog) | Priorización de historias por sprint. |
 
 ---
 
-## Objetivo general
+## Diseño UML de la solución
 
-Desarrollar una aplicación móvil sencilla, moderna e intuitiva que permita a los usuarios crear y utilizar tarjetas de estudio digitales para facilitar el aprendizaje y mejorar la retención de información.
-
----
-
-## Funcionalidades principales
-
-Gestión de usuarios.
-Creación y gestión de mazos.
-Creación y gestión de tarjetas.
-Sesiones de estudio.
-Registro del progreso.
-Consulta de estadísticas.
-Comunicación entre frontend y backend.
+| Sección | Descripción |
+|---|---|
+| [Diagrama de Componentes](Diagrama-de-Componentes) | Módulos del sistema y sus interacciones. |
+| [Diagrama de Despliegue](Diagrama-de-Despliegue) | Infraestructura y despliegue de backend/frontend. |
