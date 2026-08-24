@@ -1,7 +1,7 @@
 Home
 ---
 
-## Documentación del proyecto
+## Modelo Conceptual
 
 | Sección | 
 |---|
