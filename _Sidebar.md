@@ -3,9 +3,9 @@ Home
 
 ## Documentación del proyecto
 
-| Sección | Descripción |
-|---|---|
-| [Introducción](Introduccion) | Descripción general, objetivo y alcance del proyecto. |
+| Sección | 
+|---|
+| [Enunciado del Proyecto](Enunciado del Proyecto) |
 | [Requerimientos Funcionales](Requerimientos-Funcionales) | Funcionalidades que deberá cumplir el sistema. |
 
 ---
