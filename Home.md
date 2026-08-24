@@ -4,7 +4,7 @@ FlashLearn es una aplicación móvil para Android orientada a mejorar el aprendi
 
 ---
 
-# Flash Cards 
+# FlashLearn 
 
 | Integrantes | Correo | Rol |
 | :--- | :--- | :--- |
