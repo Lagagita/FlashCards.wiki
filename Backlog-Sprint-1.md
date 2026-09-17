@@ -1,7 +1,5 @@
 # Sprint Backlog (1)
 
-**Duración: 4 semanas**
-
 ## Semana 1
 
 | Código | HU | PHU* | Responsable |
