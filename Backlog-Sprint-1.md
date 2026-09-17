@@ -1,7 +1,5 @@
 # Sprint Backlog (1)
 
-## Semana 1
-
 | Código | HU | PHU* | Responsable |
 |---|---|---|---|
 | HU001 | Crear materia | 3 | Valentina Gaviria |
