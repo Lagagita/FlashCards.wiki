@@ -2,4 +2,7 @@
 
 | HU | Development | ¿Qué ha hecho? | ¿Existe algún bloqueante? | ¿Qué voy a hacer? |
 |---|---|---|---|---|
-| [HU001] | Valentina Gaviria | | | 
+| [HU001](HU001) | Valentina Gaviria | | | 
+| [HU002](HU002) | Valentina Gaviria | | | 
+| [HU003](HU003) | Michael Sierra | Instalación Quarqus y desarrollo backend | Obtuve un error al momento de actualizar todos los MAVEN | nvestigar y solucionar el error.
+| [HU004](HU004) | Michael Sierra | | | 
