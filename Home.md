@@ -17,6 +17,6 @@ No se contempla en esta versión la generación automática de preguntas mediant
 | Integrante | Correo | Rol |
 |---|---|---|
 | Giovanny Alexander Briceño | [gbricenor@ucentral.edu.co](mailto:gbricenor@ucentral.edu.co) | Supervisor |
-| Valentina Gaviria | correo@universidad.edu.co | Desarrollador |
+| Valentina Gaviria | [vgaviriav@ucentral.edu.co](mailto:vgaviriav@ucentral.edu.co) | Desarrollador |
 | Michael Sierra | [msierram3@ucentral.edu.co](mailto:msierram3@ucentral.edu.co) | Desarrollador |
 
