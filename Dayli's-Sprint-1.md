@@ -2,6 +2,6 @@
 
 | HU | Development | ¿Qué ha hecho? | ¿Existe algún bloqueante? | ¿Qué voy a hacer? |
 |---|---|---|---|---|
-| [HU001](HU001) | Valentina Gaviria | Desarrollo backend| Ninguno | Implementación y pruebas 
-| [HU003](HU003) | Michael Sierra | Instalación Quarkus y desarrollo backend | Obtuve un error al momento de actualizar todos los MAVEN | Investigar y solucionar el error.
+| [HU001](#) | Valentina Gaviria | Implementé y probé los endpoints POST/GET de Flashcard y Materia (Quarkus + PostgreSQL vía Docker); confirmé creación y listado funcionando correctamente con curl | Ninguno | Hacer commit y push del avance a GitHub; continuar con editar/eliminar flashcard (casi finalizado) |
+| [HU003](#) | Michael Sierra | Instalación Quarkus y desarrollo backend | Ninguno (se resolvió el error de actualización de Maven) | Continuar con el desarrollo backend |
 
