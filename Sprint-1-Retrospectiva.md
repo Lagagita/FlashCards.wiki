@@ -9,12 +9,12 @@ Construir la base inicial del backend de la aplicación mediante la configuraci�
 
 ## ✅ ¿Qué salió bien?
 
-- Se logró configurar correctamente el entorno de desarrollo con **Quarkus, PostgreSQL y Docker**, permitiendo iniciar el desarrollo del backend.
+- Se configuró correctamente el entorno de desarrollo con **Quarkus, PostgreSQL y Docker**, permitiendo iniciar el desarrollo del backend.
 
-- Se implementaron y probaron exitosamente los endpoints **POST `/flashcards`** para la creación de flashcards y **GET `/flashcards`** para su consulta, verificando su funcionamiento mediante cURL.
+- Se implementaron y probaron exitosamente los endpoints **POST `/flashcards`** y **GET `/flashcards`**, verificando su funcionamiento mediante cURL.
 
-- Se avanzó en la funcionalidad de **edición de la materia**, logrando implementar parte de la lógica necesaria para actualizar la información existente.
+- Se avanzó en el desarrollo de la **edición de la materia**, dejando encaminada la funcionalidad para actualizar la información existente.
 
-- Se logró resolver el inconveniente relacionado con la **actualización de Maven**, permitiendo continuar con el desarrollo del proyecto sin bloqueos.
+- Se resolvieron problemas relacionados con la configuración y actualización de **Maven**, evitando que estos bloquearan el desarrollo.
 
-- El equipo logró mantener avances independientes en las diferentes funcionalidades y dejó una base funcional para continuar con las operaciones de edición y eliminación de flashcards y materias.
+- Se estableció una base funcional para continuar con las operaciones pendientes del sistema.
