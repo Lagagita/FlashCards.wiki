@@ -44,3 +44,19 @@ Construir la base inicial del backend de la aplicación mediante la configuraci�
 - La comunicación constante entre los integrantes ayuda a resolver problemas técnicos y evitar retrasos.
 
 - Una estimación adecuada de las tareas permite organizar mejor el trabajo y cumplir los objetivos del Sprint.
+
+## 🚀 Acciones de mejora
+
+- Realizar una **validación inicial del entorno de desarrollo** antes de comenzar cada Sprint, verificando Quarkus, Maven, PostgreSQL, Docker y las dependencias necesarias.
+
+- Documentar las **configuraciones y soluciones a problemas técnicos** encontrados durante el desarrollo, para facilitar su solución en futuras tareas.
+
+- Dividir las funcionalidades que tengan mayor complejidad en **tareas más pequeñas**, permitiendo realizar un mejor seguimiento del avance.
+
+- Priorizar la finalización y validación de la **funcionalidad de edición de la materia** antes de iniciar nuevas funcionalidades relacionadas.
+
+- Realizar pruebas de los endpoints de manera progresiva mediante **cURL**, evitando dejar la validación para el final del Sprint.
+
+- Mejorar la **estimación de tiempos y esfuerzo** de las tareas, teniendo en cuenta posibles dificultades de configuración e integración.
+
+- Mantener una comunicación constante entre los integrantes para **detectar bloqueos y resolverlos oportunamente**.
