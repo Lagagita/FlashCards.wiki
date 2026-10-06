@@ -18,3 +18,15 @@ Construir la base inicial del backend de la aplicación mediante la configuraci�
 - Se resolvieron problemas relacionados con la configuración y actualización de **Maven**, evitando que estos bloquearan el desarrollo.
 
 - Se estableció una base funcional para continuar con las operaciones pendientes del sistema.
+
+## ⚠️ ¿Qué no salió bien / dificultades?
+
+- Se presentaron dificultades durante la **configuración inicial de Quarkus y Maven**, especialmente relacionadas con la actualización y configuración de dependencias.
+
+- La configuración del entorno con **PostgreSQL y Docker** requirió tiempo adicional para lograr una conexión y funcionamiento adecuados con el backend.
+
+- La funcionalidad de **edición de la materia** no se logró completar en su totalidad durante el Sprint, por lo que queda pendiente finalizar y validar su funcionamiento.
+
+- Algunas funcionalidades requirieron pruebas adicionales para garantizar que los endpoints respondieran correctamente y que la información se almacenara y consultara de manera adecuada.
+
+- Se evidenció que algunas tareas podían requerir más tiempo del estimado inicialmente, por lo que será necesario mejorar la estimación y planificación de las actividades para los siguientes Sprints.
