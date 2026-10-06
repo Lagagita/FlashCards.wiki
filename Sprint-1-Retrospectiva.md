@@ -30,3 +30,17 @@ Construir la base inicial del backend de la aplicación mediante la configuraci�
 - Algunas funcionalidades requirieron pruebas adicionales para garantizar que los endpoints respondieran correctamente y que la información se almacenara y consultara de manera adecuada.
 
 - Se evidenció que algunas tareas podían requerir más tiempo del estimado inicialmente, por lo que será necesario mejorar la estimación y planificación de las actividades para los siguientes Sprints.
+
+## 📚 Lecciones aprendidas
+
+- Es importante validar la configuración del entorno antes de iniciar el desarrollo para evitar bloqueos posteriores.
+
+- La integración de **Quarkus, PostgreSQL y Docker** permitió fortalecer los conocimientos sobre la comunicación entre el backend y la base de datos.
+
+- Las pruebas con **cURL** facilitaron la validación de los endpoints antes de integrarlos con otras partes del sistema.
+
+- Las funcionalidades complejas deben dividirse en tareas más pequeñas para facilitar su implementación y seguimiento.
+
+- La comunicación constante entre los integrantes ayuda a resolver problemas técnicos y evitar retrasos.
+
+- Una estimación adecuada de las tareas permite organizar mejor el trabajo y cumplir los objetivos del Sprint.
