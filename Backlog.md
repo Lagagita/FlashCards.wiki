@@ -4,10 +4,10 @@
 
 | Código | HU | PHU* | Sprint1 | Sprint2 | Responsable |
 |---|---|---|---|---|---|
-| [HU001](HU001) | Crear materia | M | X | | Valentina Gaviria |
+| [HU001](HU001) | Crear materia | M | X | | Michael Sierra |
 | [HU002](HU002) | Editar materia | M | X | | Valentina Gaviria |
 | [HU003](HU003) | Eliminar materia | M | X | | Michael Sierra |
-| [HU004](HU004) | Advertencia antes de eliminar materia con tarjetas asociadas | S | X | | Michael Sierra |
+| [HU004](HU004) | Advertencia antes de eliminar materia con tarjetas asociadas | S | X | | Valentina Gaviria |
 | [HU005](HU005) | Cancelar eliminación de materia | S |  | | Michael Sierra |
 | [HU006](HU006) | Ver listado de materias | M |  | | Valentina Gaviria |
 | [HU007](HU007) | Ver total de tarjetas y pendientes por materia | M |  | | Valentina Gaviria |
