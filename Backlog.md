@@ -10,7 +10,7 @@
 | [HU004](HU004) | Advertencia antes de eliminar materia con tarjetas asociadas | S | X | | Valentina Gaviria |
 | [HU005](HU005) | Cancelar eliminación de materia | S |  | | Michael Sierra |
 | [HU006](HU006) | Ver listado de materias | M |  | | Valentina Gaviria |
-| [HU007](HU007) | Ver total de tarjetas y pendientes por materia | M |  | | Valentina Gaviria |
+| [HU007](HU007) | Ver total de tarjetas pendientes por materia | M |  | | Valentina Gaviria |
 | [HU008](HU008) | Crear tarjeta manual (pregunta/respuesta) | M |  | | Michael Sierra |
 | [HU009](HU009) | Editar tarjeta existente | M |  | | Valentina Gaviria |
 | [HU010](HU010) | Eliminar tarjeta individual | M |  | | Michael Sierra |
