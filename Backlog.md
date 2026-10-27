@@ -8,13 +8,13 @@
 | [HU002](HU002) | Editar materia | M | X | | Valentina Gaviria |
 | [HU003](HU003) | Eliminar materia | M | X | | Michael Sierra |
 | [HU004](HU004) | Advertencia antes de eliminar materia con tarjetas asociadas | S | X | | Valentina Gaviria |
-| [HU005](HU005) | Cancelar eliminación de materia | S |  | | Michael Sierra |
-| [HU006](HU006) | Ver listado de materias | M |  | | Valentina Gaviria |
-| [HU007](HU007) | Ver total de tarjetas pendientes por materia | M |  | | Valentina Gaviria |
-| [HU008](HU008) | Crear tarjeta manual (pregunta/respuesta) | M |  | | Michael Sierra |
+| [HU005](HU005) | Cancelar eliminación de materia | S | X | | Michael Sierra |
+| [HU006](HU006) | Ver listado de materias | M | X | | Valentina Gaviria |
+| [HU007](HU007) | Ver total de tarjetas pendientes por materia | M | X | | Valentina Gaviria |
+| [HU008](HU008) | Crear tarjeta manual (pregunta/respuesta) | M | X | | Michael Sierra |
 | [HU009](HU009) | Editar tarjeta existente | M |  | | Valentina Gaviria |
 | [HU010](HU010) | Eliminar tarjeta individual | M |  | | Michael Sierra |
-| [HU011](HU011) | Ver listado de tarjetas de una materia | M |  | | Valentina Gaviria |
+| [HU011](HU011) | Ver listado de tarjetas de una materia | M | X | | Valentina Gaviria |
 | [HU012](HU012) | Iniciar sesión de estudio | M |  | | Michael Sierra |
 | [HU013](HU013) | Selección automática de tarjetas vencidas para repaso | M |  | | Michael Sierra |
 | [HU014](HU014) | Revelar respuesta con animación flip | M |  | | Valentina Gaviria |
