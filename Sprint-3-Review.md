@@ -4,8 +4,8 @@
 
 | Campo | Detalle |
 |---|---|
-| Fecha | [fecha de la review] |
-| Hora | [hora de la review] |
+| Fecha | 13/11/2026 |
+| Hora | 22:30 |
 | Participantes | Developers: Valentina Gaviria, Michael Sierra |
 
 ## Objetivo del Sprint
