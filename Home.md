@@ -1,14 +1,47 @@
-## FlashCard
+# FlashLearn
 
-### Descripción
+> Aplicación móvil Android para **crear, organizar y estudiar tarjetas de aprendizaje (flashcards)**, con apoyo de inteligencia artificial para generar contenido de estudio.
 
-El proyecto consiste en desarrollar una aplicación móvil para Android que permita a los estudiantes crear, organizar y estudiar tarjetas de aprendizaje (flash cards). La aplicación permitirá registrar materias o categorías, crear tarjetas con preguntas y respuestas, editarlas y eliminarlas, así como estudiar mediante un modo de repaso donde el usuario visualizará la pregunta y posteriormente podrá revelar la respuesta.
+---
 
-Además, la aplicación incluirá funciones para marcar el nivel de dominio de cada tarjeta (por ejemplo, “Aprendida” o “Repasar”), realizar búsquedas por materia y consultar estadísticas básicas sobre el progreso del estudio, como el número de tarjetas estudiadas y el porcentaje de avance.
+## Descripción
 
-Como parte del alcance, la información se almacenará en una base de datos local o en Firebase, dependiendo de la implementación elegida. El proyecto estará orientado a estudiantes que deseen mejorar sus hábitos de estudio mediante el aprendizaje activo.
+FlashLearn permite a los estudiantes organizar su estudio por **materias**, crear **tarjetas** de pregunta y respuesta, editarlas y eliminarlas, y repasarlas en **sesiones de estudio** donde primero se ve la pregunta y luego se revela la respuesta con una animación tipo flip.
 
-No se contempla en esta versión la generación automática de preguntas mediante inteligencia artificial, la sincronización entre múltiples dispositivos, la colaboración en tiempo real entre usuarios ni el desarrollo para plataformas diferentes a Android.
+Cada tarjeta se marca como **"Aprendida"** o **"Repasar"**, de modo que las próximas sesiones se enfocan en lo que el estudiante aún no domina. La aplicación también ofrece búsqueda de tarjetas por materia y estadísticas de progreso (tarjetas estudiadas y porcentaje aprendido).
+
+Como apoyo adicional, el estudiante puede **generar tarjetas automáticamente con IA (Gemini)** indicando un tema, una cantidad y un nivel de dificultad, y aprobar o descartar cada una antes de guardarla.
+
+---
+
+## Alcance
+
+**Incluye**
+- Gestión de materias (crear, editar, eliminar con advertencia, listar con progreso).
+- Gestión de tarjetas (crear, editar, eliminar, listar por materia).
+- Sesión de estudio con selección de tarjetas vencidas y animación flip.
+- Marcado de dominio ("Aprendida" / "Repasar") y registro del historial de estudio.
+- Generación de tarjetas con IA y revisión antes de guardarlas.
+- Estadísticas de progreso por materia y persistencia de la información.
+
+**No incluye**
+- Sincronización entre múltiples dispositivos.
+- Colaboración en tiempo real entre usuarios.
+- Versiones para plataformas distintas a Android.
+
+---
+
+## Tecnologías
+
+| Capa | Tecnología |
+|---|---|
+| App móvil | Android, Kotlin, Jetpack Compose, Material 3 |
+| Base de datos local | Room |
+| Backend (API REST) | Quarkus (Java 21) |
+| Base de datos del servidor | PostgreSQL |
+| Inteligencia artificial | Gemini API |
+| Despliegue | Docker / Render |
+| Gestión del proyecto | Scrum, GitHub Wiki |
 
 ---
 
@@ -16,7 +49,37 @@ No se contempla en esta versión la generación automática de preguntas mediant
 
 | Integrante | Correo | Rol |
 |---|---|---|
-| Giovanny Alexander Briceño | [gbricenor@ucentral.edu.co](mailto:gbricenor@ucentral.edu.co) | Supervisor |
-| Valentina Gaviria | [vgaviriav@ucentral.edu.co](mailto:vgaviriav@ucentral.edu.co) | Desarrollador |
-| Michael Sierra | [msierram3@ucentral.edu.co](mailto:msierram3@ucentral.edu.co) | Desarrollador |
+| Giovanny Alexander Briceño | gbricenor@ucentral.edu.co | Supervisor |
+| Valentina Gaviria | vgaviriav@ucentral.edu.co | Desarrolladora |
+| Michael Sierra | msierram3@ucentral.edu.co | Desarrollador |
 
+---
+
+## Documentación
+
+| Sección | Contenido |
+|---|---|
+| **Modelo Conceptual** | [Enunciado del Proyecto](Enunciado-del-Proyecto) · [Modelo Conceptual](Modelo-Conceptual) |
+| **Análisis** | [Requerimientos](Requerimientos) · [Historias de Usuario](Historias-de-Usuario) · [Backlog](Backlog) |
+
+---
+
+## Desarrollo por Sprint
+
+| Sprint | Duración | Estado | Backlog | Daily's | Retrospectiva | Review |
+|---|---|---|---|---|---|---|
+| **Sprint #1** | 4 semanas | Finalizado | [Backlog](Sprint-1-Backlog) | [Daily's](Sprint-1-Dailys) | [Retrospectiva](Sprint-1-Retrospectiva) | [Review](Sprint-1-Review) |
+| **Sprint #2** | — | En curso | [Backlog](Sprint-2-Backlog) | [Daily's](Sprint-2-Dailys) | [Retrospectiva](Sprint-2-Retrospectiva) | [Review](Sprint-2-Review) |
+| **Sprint #3** | — | Planeado | [Backlog](Sprint-3-Backlog) | [Daily's](Sprint-3-Dailys) | [Retrospectiva](Sprint-3-Retrospectiva) | [Review](Sprint-3-Review) |
+
+---
+
+## Avance del producto
+
+| Módulo | Historias | Estado |
+|---|---|---|
+| Materias | HU001 – HU007 |  Backend implementado |
+| Tarjetas | HU008 – HU011 |  Backend implementado |
+| Sesión de estudio | HU012 – HU014 |  En desarrollo |
+| Generación con IA | HU016 – HU019 |  Planeado |
+| Progreso e historial | HU020 – HU030 |  Planeado |
