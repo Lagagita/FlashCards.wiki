@@ -111,15 +111,6 @@ Se implementaron:
 - [Se habilitó el inicio de la sesión de estudio con selección de tarjetas vencidas.]
 - Se realizaron Daily's para el seguimiento del avance y los bloqueantes.
 
-## Demostración
-
-| Historia de Usuario | Desarrollador | Demostración |
-|---|---|---|
-| HU009 | Michael Sierra | VIDEO_HU009 |
-| HU010 | Michael Sierra | VIDEO_HU010 |
-| HU012 | Valentina Gaviria | VIDEO_HU012 |
-| HU013 | Valentina Gaviria | VIDEO_HU013 |
-
 ## Acciones para el Próximo Sprint
 
 - Implementar la animación flip, el marcado de tarjetas como «Aprendida» o «Repasar» y la actualización del próximo repaso.
