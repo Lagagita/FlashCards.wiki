@@ -88,7 +88,7 @@ Se implementaron:
 
 ## Bloqueantes Presentados
 
-- [Describir los bloqueantes reportados en los Daily's. Si no hubo, escribir: "Durante el Sprint no se reportaron bloqueantes en los Daily's".]
+- Durante el Sprint no se reportaron bloqueantes en los Daily's
 
 ## Cumplimiento del Sprint
 
