@@ -4,10 +4,10 @@
 **Developers:** Valentina Gaviria / Michael Sierra
 ---
 
-## 🎯 Objetivo del Sprint
+## Objetivo del Sprint
 Construir la base inicial del backend de la aplicación mediante la configuración de Quarkus, PostgreSQL y Docker, e implementar y validar los primeros endpoints para la gestión de flashcards, estableciendo una base funcional para continuar con el desarrollo de las operaciones CRUD.
 
-## ✅ ¿Qué salió bien?
+## ¿Qué salió bien?
 
 - Se configuró correctamente el entorno de desarrollo con **Quarkus, PostgreSQL y Docker**, permitiendo iniciar el desarrollo del backend.
 
@@ -19,7 +19,7 @@ Construir la base inicial del backend de la aplicación mediante la configuraci�
 
 - Se estableció una base funcional para continuar con las operaciones pendientes del sistema.
 
-## ⚠️ ¿Qué no salió bien / dificultades?
+## ¿Qué no salió bien / dificultades?
 
 - Se presentaron dificultades durante la **configuración inicial de Quarkus y Maven**, especialmente relacionadas con la actualización y configuración de dependencias.
 
@@ -31,7 +31,7 @@ Construir la base inicial del backend de la aplicación mediante la configuraci�
 
 - Se evidenció que algunas tareas podían requerir más tiempo del estimado inicialmente, por lo que será necesario mejorar la estimación y planificación de las actividades para los siguientes Sprints.
 
-## 📚 Lecciones aprendidas
+## Lecciones aprendidas
 
 - Es importante validar la configuración del entorno antes de iniciar el desarrollo para evitar bloqueos posteriores.
 
@@ -45,7 +45,7 @@ Construir la base inicial del backend de la aplicación mediante la configuraci�
 
 - Una estimación adecuada de las tareas permite organizar mejor el trabajo y cumplir los objetivos del Sprint.
 
-## 🚀 Acciones de mejora
+## Acciones de mejora
 
 - Realizar una **validación inicial del entorno de desarrollo** antes de comenzar cada Sprint, verificando Quarkus, Maven, PostgreSQL, Docker y las dependencias necesarias.
 
