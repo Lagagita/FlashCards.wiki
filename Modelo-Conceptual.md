@@ -60,15 +60,15 @@ classDiagram
 
 | Entidad | Descripción | Estado |
 |---|---|---|
-| **Materia** | Tema de estudio creado por el estudiante. Agrupa tarjetas y se identifica con un nombre, una descripción opcional y un color. | ✅ Implementada |
-| **Tarjeta** | Par pregunta/respuesta que pertenece a una materia. Guarda su nivel de dominio y la fecha del próximo repaso. | ✅ Implementada (sin `proximoRepaso`) |
-| **NivelDominio** | Estado de una tarjeta: `REPASAR` (pendiente, valor inicial) o `APRENDIDA`. | ✅ Implementada |
-| **SesionEstudio** | Repaso de las tarjetas de una materia. Al finalizar muestra el porcentaje de aciertos y las tarjetas correctas sobre el total. | ⏳ Planeada |
-| **RegistroEstudio** | Historial automático de cada respuesta dada en una sesión: si fue correcta y el tiempo empleado. | ⏳ Planeada |
+| **Materia** | Tema de estudio creado por el estudiante. Agrupa tarjetas y se identifica con un nombre, una descripción opcional y un color. | Implementada |
+| **Tarjeta** | Par pregunta/respuesta que pertenece a una materia. Guarda su nivel de dominio y la fecha del próximo repaso. | Implementada (sin `proximoRepaso`) |
+| **NivelDominio** | Estado de una tarjeta: `REPASAR` (pendiente, valor inicial) o `APRENDIDA`. | Implementada |
+| **SesionEstudio** | Repaso de las tarjetas de una materia. Al finalizar muestra el porcentaje de aciertos y las tarjetas correctas sobre el total. | Planeada |
+| **RegistroEstudio** | Historial automático de cada respuesta dada en una sesión: si fue correcta y el tiempo empleado. | Planeada |
 
 ---
 
-## 🔗 Relaciones
+## Relaciones
 
 | Relación | Cardinalidad | Regla |
 |---|---|---|
