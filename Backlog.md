@@ -6,8 +6,8 @@
 |---|---|---|---|---|---|---|
 | [HU001](https://github.com/Lagagita/FlashCards/wiki/HU001) | Crear materia | M | X | | | Michael Sierra |
 | [HU002](https://github.com/Lagagita/FlashCards/wiki/HU002) | Editar materia | M | X | | | Michael Sierra |
-| [HU003](https://github.com/Lagagita/FlashCards/wiki/HU003) | Eliminar materia | M | | | | Michael Sierra |
-| [HU004](https://github.com/Lagagita/FlashCards/wiki/HU004) | Advertencia antes de eliminar materia con tarjetas asociadas | S | | | | Valentina Gaviria |
+| [HU003](https://github.com/Lagagita/FlashCards/wiki/HU003) | Eliminar materia | M | X| | | Michael Sierra |
+| [HU004](https://github.com/Lagagita/FlashCards/wiki/HU004) | Advertencia antes de eliminar materia con tarjetas asociadas | S | X | | | Valentina Gaviria |
 | [HU005](https://github.com/Lagagita/FlashCards/wiki/HU005) | Cancelar eliminación de materia | S | | | | Michael Sierra |
 | [HU006](https://github.com/Lagagita/FlashCards/wiki/HU006) | Ver listado de materias | M | | X | | Michael Sierra |
 | [HU007](https://github.com/Lagagita/FlashCards/wiki/HU007) | Ver total de tarjetas pendientes por materia | M | | X | | Michael Sierra |
